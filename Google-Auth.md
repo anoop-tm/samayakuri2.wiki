@@ -32,7 +32,18 @@
 ```
 _The keys mentioned are added when following step-4_
 
-6. Create a oauth client id. You will need to add the sha-1 key created on the step when signin the flutter application. Add also the name of the application from AndroidManifest.yml
+
+
+6. Run (eg) `keytool -list -v -keystore C:\Users\MG\Desktop\test.jks -alias test` to view the sha-1.
+1. Go to [Google developer console](https://console.developers.google.com/)
+1. Create a OAuth client id. 
+![Image of google auth id create page](https://user-images.githubusercontent.com/6057298/73176590-b0329100-4104-11ea-8d10-298f96546747.png)
+1. You might be needing to give consent before adding a credential.
+
+With this, the application should work!
+
+
+***
 
 
 ##### References
