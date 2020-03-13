@@ -47,4 +47,5 @@ With this, the application should work!
 
 
 ##### References
-1. [Without using Firebase](https://github.com/dwyl/learn-flutter/issues/4#issuecomment-578737531)
+1. https://github.com/dwyl/learn-flutter/issues/4#issuecomment-578737531
+1. https://flutterowl.com/flutter-google-login/
